@@ -691,7 +691,7 @@
             <trackzipperfactor value="0.0" />
             <explosion duration="*0.6" radius="*0.6" />
             <nitro engine-force="*0.8" consumption="1" max="5" max-speed-increase="3" duration="0.1" min-burst="0.1" fade-out-time="0.8" />
-            <slipstream length="*0.9" max-speed-increase="2" add-power="150" collect-time="*1.1"
+            <slipstream length="*0.6" max-speed-increase="1" add-power="50" collect-time="*0.75"
                    duration-factor="*0.6" fade-out-time="*1" />
             <parachute lbound-fraction="0.55" ubound-fraction="0.35" />
             <tyres
